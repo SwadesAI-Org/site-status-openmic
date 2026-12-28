@@ -1,0 +1,803 @@
+{
+  "product": "OpenMic.ai",
+  "host": "status.openmic.ai",
+  "state": "major_outage",
+  "history_days": 90,
+  "days": [
+    {
+      "day": "2026-09-29",
+      "state": "operational"
+    },
+    {
+      "day": "2026-09-30",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-01",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-02",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-03",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-04",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-05",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-06",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-07",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-08",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-09",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-10",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-11",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-12",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-13",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-14",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-15",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-16",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-17",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-18",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-19",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-20",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-21",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-22",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-23",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-24",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-25",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-26",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-27",
+      "state": "operational"
+    },
+    {
+      "day": "2026-10-28",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-10-29",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-10-30",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-10-31",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-01",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-02",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-03",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-04",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-05",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-06",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-07",
+      "state": "operational"
+    },
+    {
+      "day": "2026-11-08",
+      "state": "operational"
+    },
+    {
+      "day": "2026-11-09",
+      "state": "operational"
+    },
+    {
+      "day": "2026-11-10",
+      "state": "operational"
+    },
+    {
+      "day": "2026-11-11",
+      "state": "operational"
+    },
+    {
+      "day": "2026-11-12",
+      "state": "operational"
+    },
+    {
+      "day": "2026-11-13",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-14",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-15",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-16",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-17",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-18",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-19",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-20",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-21",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-22",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-23",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-24",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-25",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-26",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-27",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-28",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-29",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-11-30",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-01",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-02",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-03",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-04",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-05",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-06",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-07",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-08",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-09",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-10",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-11",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-12",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-13",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-14",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-15",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-16",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-17",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-18",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-19",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-20",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-21",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-22",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-23",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-24",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-25",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-26",
+      "state": "major_outage"
+    },
+    {
+      "day": "2026-12-27",
+      "state": "major_outage"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "aa444f76-d8b6-447a-9d1a-bbb235b92064",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-25T21:39:12.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "b36bddb6-42ec-4a61-afae-4cfddab80e5f",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-24T10:53:15.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "e4618fee-ebdf-428f-83a0-4671f15c127d",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-23T13:09:29.000Z",
+      "ended_at": "2026-12-23T13:38:54.000Z",
+      "updates": []
+    },
+    {
+      "id": "852eadc7-2fd3-4dfe-8ad5-02cefac19c9f",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-23T07:59:14.000Z",
+      "ended_at": "2026-12-23T12:38:40.000Z",
+      "updates": []
+    },
+    {
+      "id": "105dec3d-9bf7-4280-9e10-273cbfeffea8",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-23T02:04:43.000Z",
+      "ended_at": "2026-12-23T07:59:14.000Z",
+      "updates": []
+    },
+    {
+      "id": "194d8fa1-3cfb-4e8e-86d6-83d8899b3d72",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-22T06:52:38.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "65c57a32-b63d-4e41-8302-1d05306aba81",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-20T12:36:15.000Z",
+      "ended_at": "2026-12-20T12:36:15.000Z",
+      "updates": []
+    },
+    {
+      "id": "59f897fb-88e6-4662-ae93-035afb99aa25",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-20T09:24:17.000Z",
+      "ended_at": "2026-12-20T09:24:17.000Z",
+      "updates": []
+    },
+    {
+      "id": "8c5d40a7-8f25-47c9-9ba6-4f2a280c6072",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-20T04:23:42.000Z",
+      "ended_at": "2026-12-20T04:23:42.000Z",
+      "updates": []
+    },
+    {
+      "id": "bb73af2e-cfa5-4f63-8d70-7678ba05722d",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-19T11:45:01.000Z",
+      "ended_at": "2026-12-24T11:45:00.000Z",
+      "updates": []
+    },
+    {
+      "id": "3d314493-f324-4901-a115-7c8bcf45a993",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-17T14:26:24.000Z",
+      "ended_at": "2026-12-17T14:26:24.000Z",
+      "updates": []
+    },
+    {
+      "id": "50f52b65-ffb2-4064-9c8a-4b997d447faa",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-16T20:47:52.000Z",
+      "ended_at": "2026-12-16T20:47:52.000Z",
+      "updates": []
+    },
+    {
+      "id": "c0e77b0a-cb2d-480b-af73-5b1f58a4de5b",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-15T22:41:26.000Z",
+      "ended_at": "2026-12-15T22:41:26.000Z",
+      "updates": []
+    },
+    {
+      "id": "0e415826-24b8-43ef-89e5-59ce23cd1660",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-15T21:47:26.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "23c2c984-108e-4812-a07f-af89ca2b2568",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-15T05:10:41.000Z",
+      "ended_at": "2026-12-15T05:11:32.000Z",
+      "updates": []
+    },
+    {
+      "id": "319881af-d9ec-4058-a5c4-8d32a08c8fe2",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-14T20:18:12.000Z",
+      "ended_at": "2026-12-14T20:18:12.000Z",
+      "updates": []
+    },
+    {
+      "id": "fb2383d4-df07-40b9-bb37-2ee1cd687fe5",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-14T15:47:35.000Z",
+      "ended_at": "2026-12-15T20:44:07.000Z",
+      "updates": []
+    },
+    {
+      "id": "609cfa97-24fd-437a-bfe2-b62bc4e56820",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-14T12:49:46.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "16df5aef-5a59-4340-a7d4-12bd9d97b24b",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-13T09:43:20.000Z",
+      "ended_at": "2026-12-13T09:43:20.000Z",
+      "updates": []
+    },
+    {
+      "id": "d48e3000-bf81-468a-80a2-2e5807751e04",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-13T09:42:59.000Z",
+      "ended_at": "2026-12-13T09:42:59.000Z",
+      "updates": []
+    },
+    {
+      "id": "a4cd9fcf-b55c-435f-9e6c-9026210188c1",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-12T11:30:19.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "aa26ee3e-04a9-488f-99fd-a391c620886e",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-11T18:18:01.000Z",
+      "ended_at": "2026-12-11T18:18:01.000Z",
+      "updates": []
+    },
+    {
+      "id": "fc7948b8-c454-43f4-a7eb-b6be49e81b8e",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-11T17:17:15.000Z",
+      "ended_at": "2026-12-11T17:17:15.000Z",
+      "updates": []
+    },
+    {
+      "id": "f55ae76b-6219-4ff8-9795-4c54524585fa",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-11T06:21:44.000Z",
+      "ended_at": "2026-12-14T13:43:15.000Z",
+      "updates": []
+    },
+    {
+      "id": "1b6f6f5b-58c8-4d18-bd81-f4e96017ce4b",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-10T14:40:38.000Z",
+      "ended_at": "2026-12-10T14:40:38.000Z",
+      "updates": []
+    },
+    {
+      "id": "239db5c2-7aff-40d6-bda7-7ba35199c701",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-09T18:17:03.000Z",
+      "ended_at": "2026-12-10T15:17:02.000Z",
+      "updates": []
+    },
+    {
+      "id": "b640d8aa-efa0-4261-a959-ce85979a20f6",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-09T04:20:58.000Z",
+      "ended_at": "2026-12-09T11:20:58.000Z",
+      "updates": []
+    },
+    {
+      "id": "6a859cd2-ae83-46ee-88af-4e3f9ea122f9",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-08T16:08:16.000Z",
+      "ended_at": "2026-12-08T16:08:16.000Z",
+      "updates": []
+    },
+    {
+      "id": "8e16fbc5-066c-4f69-8118-68a161b62899",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-08T14:25:14.000Z",
+      "ended_at": "2026-12-14T14:43:31.000Z",
+      "updates": []
+    },
+    {
+      "id": "d196d9c2-b481-45ec-9d91-28978a69a754",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-07T21:45:15.000Z",
+      "ended_at": "2026-12-22T19:06:12.000Z",
+      "updates": []
+    },
+    {
+      "id": "75bac52c-ec2f-45cf-9b30-b29f6562eed5",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-07T18:40:02.000Z",
+      "ended_at": "2026-12-07T18:40:02.000Z",
+      "updates": []
+    },
+    {
+      "id": "0827a6a4-9a63-4979-8c92-49eee690f8d8",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-12-06T08:07:31.000Z",
+      "ended_at": "2026-12-06T08:07:31.000Z",
+      "updates": []
+    },
+    {
+      "id": "26150d3c-f24b-45b0-aeff-ca99855e26de",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-03T18:04:48.000Z",
+      "ended_at": "2026-12-03T18:04:48.000Z",
+      "updates": []
+    },
+    {
+      "id": "2f174155-7fbc-4bf5-b22e-004103b9bb40",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-02T21:15:30.000Z",
+      "ended_at": "2026-12-02T21:15:30.000Z",
+      "updates": []
+    },
+    {
+      "id": "fe06b069-9fc8-4dce-8371-71c4ab085f1d",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-01T22:22:29.000Z",
+      "ended_at": "2026-12-02T15:28:34.000Z",
+      "updates": []
+    },
+    {
+      "id": "802947f0-8212-44a8-8e4c-e67ab3a55ea2",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-01T21:21:16.000Z",
+      "ended_at": "2026-12-02T15:28:34.000Z",
+      "updates": []
+    },
+    {
+      "id": "62355a39-3c35-42a6-9fef-473680d29865",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-12-01T19:33:01.000Z",
+      "ended_at": "2026-12-01T19:33:01.000Z",
+      "updates": []
+    },
+    {
+      "id": "192cc7c7-116c-4594-b10b-fd32b1f583dd",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-11-29T17:27:17.000Z",
+      "ended_at": "2026-11-29T17:27:17.000Z",
+      "updates": []
+    },
+    {
+      "id": "a74f4841-443b-4474-a235-06b02d05ef03",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-11-28T16:36:03.000Z",
+      "ended_at": "2026-11-28T16:36:03.000Z",
+      "updates": []
+    },
+    {
+      "id": "2ca95dc5-9bb8-45cc-bc6a-83c5061fe478",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-28T11:30:06.000Z",
+      "ended_at": "2026-12-11T11:30:18.000Z",
+      "updates": []
+    },
+    {
+      "id": "1ba3036a-231a-492e-905c-268720ea290c",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-11-28T11:00:01.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "1820bea5-1b09-4f38-8d23-26ac6c4d1909",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-27T13:19:50.000Z",
+      "ended_at": "2026-11-30T14:59:47.000Z",
+      "updates": []
+    },
+    {
+      "id": "39a1ec18-1621-4b9b-a8b5-2d6fe6cace84",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-27T13:17:00.000Z",
+      "ended_at": "2026-12-08T13:17:00.000Z",
+      "updates": []
+    },
+    {
+      "id": "b3db2933-be01-4735-b379-132b6c941d42",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-27T12:38:37.000Z",
+      "ended_at": "2026-11-30T17:58:46.000Z",
+      "updates": []
+    },
+    {
+      "id": "3af6ec41-c413-4d7d-809d-202bc69e2e6a",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-11-26T08:17:01.000Z",
+      "ended_at": null,
+      "updates": []
+    },
+    {
+      "id": "d9057e5a-19a5-49ff-86fe-dd6914a01890",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-11-24T23:01:10.000Z",
+      "ended_at": "2026-11-24T23:01:10.000Z",
+      "updates": []
+    },
+    {
+      "id": "24b0a9fb-cd64-49d9-8b40-c39ea3322016",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-23T20:18:01.000Z",
+      "ended_at": "2026-11-23T20:18:01.000Z",
+      "updates": []
+    },
+    {
+      "id": "b117044b-45ec-47be-aaca-7d614410a02b",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-23T15:21:01.000Z",
+      "ended_at": "2026-11-24T18:17:55.000Z",
+      "updates": []
+    },
+    {
+      "id": "87164b9c-cbfc-4329-88e0-4c6d6e1c82ad",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-23T12:19:27.000Z",
+      "ended_at": "2026-11-24T21:19:37.000Z",
+      "updates": []
+    },
+    {
+      "id": "bd569e87-4781-4441-85e7-cb61e1be7f78",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-23T11:00:01.000Z",
+      "ended_at": "2026-11-27T11:00:00.000Z",
+      "updates": []
+    },
+    {
+      "id": "941a604c-f812-4d2f-9478-b02b0db4abdb",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-15T23:17:35.000Z",
+      "ended_at": "2026-11-20T16:18:23.000Z",
+      "updates": []
+    },
+    {
+      "id": "52f4a60c-9a4e-40b4-9a47-c8b5ac03b479",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-14T00:29:07.000Z",
+      "ended_at": "2026-11-27T05:14:57.000Z",
+      "updates": []
+    },
+    {
+      "id": "cb5d8938-c722-45a1-a9cb-bf5e2a8186cd",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-02T13:17:51.000Z",
+      "ended_at": "2026-11-06T14:21:10.000Z",
+      "updates": []
+    },
+    {
+      "id": "0e70b100-3273-4a08-a808-c54040be9dca",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-10-28T05:42:34.000Z",
+      "ended_at": "2026-11-05T14:55:05.000Z",
+      "updates": []
+    }
+  ],
+  "written_at": "2026-12-28T04:01:56.100Z"
+}
