@@ -3,6 +3,8 @@
   "host": "status.openmic.ai",
   "state": "operational",
   "history_days": 90,
+  "uptime": null,
+  "components": [],
   "days": [
     {
       "day": "2026-09-30",
@@ -366,5 +368,5 @@
     }
   ],
   "incidents": [],
-  "written_at": "2026-12-28T13:45:11.797Z"
+  "written_at": "2026-12-28T19:27:23.071Z"
 }
