@@ -380,7 +380,12 @@
       "state": "ongoing",
       "started_at": "2026-12-24T10:53:15.000Z",
       "ended_at": null,
-      "updates": []
+      "updates": [
+        {
+          "at": "2026-12-28T04:02:58.933Z",
+          "words": "We are investigating a problem affecting OpenMic.ai. It began 4 days ago. Our next update will follow within 30 minutes, or sooner if anything changes."
+        }
+      ]
     },
     {
       "id": "e4618fee-ebdf-428f-83a0-4671f15c127d",
